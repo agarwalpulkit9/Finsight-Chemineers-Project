@@ -1,0 +1,55 @@
+Source: Deepak Nitrite Limited, Annual Integrated Report 2025-26
+Printed page: 403
+Content: Statement of profit and loss (consolidated, Rs crore)
+
+Consolidated Statement of Profit and Loss
+for the Year ended March 31, 2026
+Corporate Identification Number: L24110GJ1970PLC001735
+₹ in Crores 
+Notes For the year ended 
+March 31, 2026
+For the year ended 
+March 31, 2025
+I. Revenue from Operations 28 7,887.07 8,281.93 
+II. Other Income 29 59.87 83.86 
+III. Total Income (I+II) 7,946.94 8,365.79 
+IV. Expenses:
+(a) Cost of Materials Consumed 30 5,324.47 5,681.16 
+(b) Purchases of Stock-in-Trade 273.69 131.63 
+(c) Changes in Inventories of Finished Goods, Work-in-Progress and Stock-inTrade31 (55.25) (24.90) 
+(d) Employee Benefits Expense 32 423.18 392.15 
+(e) Power & Fuel Expenses 33 447.17 463.52 
+(f) Finance Costs 34 46.02 27.50 
+(g) Depreciation and Amortisation Expense 35 224.64 195.37 
+(h) Other Expenses 36 493.09 546.61 
+Total Expenses (IV) 7,177.01 7,413.04 
+V. Profit before Exceptional Items and Tax (III-IV) 769.93 952.75 
+VI. Exceptional Items 49 12.84 - 
+VII. Profit before tax (V-VI) 757.09 952.75 
+VIII. Tax Expense:
+(a) Current Tax 190.71 228.33 
+(b) Deferred Tax 15.72 27.05 
+IX. Profit for the Year (VII-VIII) 550.66 697.37 
+X. Other Comprehensive Income:
+(A) Items that will not be Reclassified to Profit and Loss:
+(a) Remeasurement of Defined Benefit Obligations (Net) 3.66 (3.61) 
+(b) Tax Effect on remeasurement of Defined Benefit obligations (Net) (0.93) 0.94 
+(c) Fair Value Gains on Investments 1.24 0.30 
+(d) Tax effect of Fair Value Gains on Investments (0.23) (0.08) 
+(B) Items that will be reclassified to profit and loss:
+(a) Exchange Differences on translation of foreign operations (7.49) (0.86) 
+(b) Tax effect on Exchange Differences on translation of foreign operations - - 
+Total Other Comprehensive Income for the Year (X) (3.75) (3.31) 
+XI. Total Comprehensive Income for the Year (IX+X) 546.91 694.06 
+XII. Profit is attributable to:
+Owners of the Company 550.53 697.24 
+Non-Controlling Interest 0.13 0.13 
+XIII. Other Comprehensive Income is attributable to:
+Owners of the Company (0.08) (2.89)
+Non-Controlling Interest (3.67) (0.42) 
+XIV. Total Comprehensive Income is attributable to:
+Owners of the Company 550.45 694.35 
+Non-Controlling Interest (3.54) (0.29) 
+Earnings Per Equity Share
+(a) Basic (Nominal Value per share ₹ 2) 45 40.36 51.12 
+(b) Diluted (Nominal Value per share ₹ 2) 45 40.36 51.12
