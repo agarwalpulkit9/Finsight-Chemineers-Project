@@ -1,0 +1,8 @@
+metric,value,meaning
+gold_fields,30,Number of fields in the gold set
+overall_accuracy,1.0,correct / all gold fields
+coverage,1.0,answered / all gold fields
+accuracy_on_answered,1.0,correct / answered
+silent_error_rate,0.0,wrong but accepted / answered
+cohens_kappa,not calculated,There are no two independent human annotations
+gold_fields_not_yet_verified,30,Check these against the report

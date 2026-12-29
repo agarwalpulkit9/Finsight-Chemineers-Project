@@ -1,0 +1,31 @@
+gold_id,company,metric,value_gold,unit_gold,financial_year,scope_gold,report_page,statement,verification_status,value_extracted,unit_extracted,scope_extracted,status,answered,correct,silent_error
+G01,Deepak Nitrite Limited,total_non_current_assets,5611.3,INR crore,FY2025-26,consolidated,402,Balance sheet,pending_manual_check,5611.3,INR crore,consolidated,accepted,True,True,False
+G02,Deepak Nitrite Limited,total_non_current_assets,4420.56,INR crore,FY2024-25,consolidated,402,Balance sheet,pending_manual_check,4420.56,INR crore,consolidated,accepted,True,True,False
+G03,Deepak Nitrite Limited,inventories,862.3,INR crore,FY2025-26,consolidated,402,Balance sheet,pending_manual_check,862.3,INR crore,consolidated,accepted,True,True,False
+G04,Deepak Nitrite Limited,inventories,926.4,INR crore,FY2024-25,consolidated,402,Balance sheet,pending_manual_check,926.4,INR crore,consolidated,accepted,True,True,False
+G05,Deepak Nitrite Limited,trade_receivables,1505.56,INR crore,FY2025-26,consolidated,402,Balance sheet,pending_manual_check,1505.56,INR crore,consolidated,accepted,True,True,False
+G06,Deepak Nitrite Limited,trade_receivables,1273.81,INR crore,FY2024-25,consolidated,402,Balance sheet,pending_manual_check,1273.81,INR crore,consolidated,accepted,True,True,False
+G07,Deepak Nitrite Limited,cash_and_cash_equivalents,243.14,INR crore,FY2025-26,consolidated,402,Balance sheet,pending_manual_check,243.14,INR crore,consolidated,accepted,True,True,False
+G08,Deepak Nitrite Limited,cash_and_cash_equivalents,179.41,INR crore,FY2024-25,consolidated,402,Balance sheet,pending_manual_check,179.41,INR crore,consolidated,accepted,True,True,False
+G09,Deepak Nitrite Limited,total_current_assets,3069.38,INR crore,FY2025-26,consolidated,402,Balance sheet,pending_manual_check,3069.38,INR crore,consolidated,accepted,True,True,False
+G10,Deepak Nitrite Limited,total_current_assets,3297.11,INR crore,FY2024-25,consolidated,402,Balance sheet,pending_manual_check,3297.11,INR crore,consolidated,accepted,True,True,False
+G11,Deepak Nitrite Limited,total_assets,8680.68,INR crore,FY2025-26,consolidated,402,Balance sheet,pending_manual_check,8680.68,INR crore,consolidated,accepted,True,True,False
+G12,Deepak Nitrite Limited,total_assets,7717.67,INR crore,FY2024-25,consolidated,402,Balance sheet,pending_manual_check,7717.67,INR crore,consolidated,accepted,True,True,False
+G13,Deepak Nitrite Limited,total_equity,5869.28,INR crore,FY2025-26,consolidated,402,Balance sheet,pending_manual_check,5869.28,INR crore,consolidated,accepted,True,True,False
+G14,Deepak Nitrite Limited,total_equity,5424.66,INR crore,FY2024-25,consolidated,402,Balance sheet,pending_manual_check,5424.66,INR crore,consolidated,accepted,True,True,False
+G15,Deepak Nitrite Limited,total_current_liabilities,1278.74,INR crore,FY2025-26,consolidated,402,Balance sheet,pending_manual_check,1278.74,INR crore,consolidated,accepted,True,True,False
+G16,Deepak Nitrite Limited,total_current_liabilities,922.76,INR crore,FY2024-25,consolidated,402,Balance sheet,pending_manual_check,922.76,INR crore,consolidated,accepted,True,True,False
+G17,Deepak Nitrite Limited,total_liabilities,2811.4,INR crore,FY2025-26,consolidated,402,Balance sheet,pending_manual_check,2811.4,INR crore,consolidated,accepted,True,True,False
+G18,Deepak Nitrite Limited,total_liabilities,2293.01,INR crore,FY2024-25,consolidated,402,Balance sheet,pending_manual_check,2293.01,INR crore,consolidated,accepted,True,True,False
+G19,Deepak Nitrite Limited,revenue_from_operations,7887.07,INR crore,FY2025-26,consolidated,403,Profit and loss,pending_manual_check,7887.07,INR crore,consolidated,accepted,True,True,False
+G20,Deepak Nitrite Limited,revenue_from_operations,8281.93,INR crore,FY2024-25,consolidated,403,Profit and loss,pending_manual_check,8281.93,INR crore,consolidated,accepted,True,True,False
+G21,Deepak Nitrite Limited,finance_costs,46.02,INR crore,FY2025-26,consolidated,403,Profit and loss,pending_manual_check,46.02,INR crore,consolidated,accepted,True,True,False
+G22,Deepak Nitrite Limited,finance_costs,27.5,INR crore,FY2024-25,consolidated,403,Profit and loss,pending_manual_check,27.5,INR crore,consolidated,accepted,True,True,False
+G23,Deepak Nitrite Limited,profit_before_tax,757.09,INR crore,FY2025-26,consolidated,403,Profit and loss,pending_manual_check,757.09,INR crore,consolidated,accepted,True,True,False
+G24,Deepak Nitrite Limited,profit_before_tax,952.75,INR crore,FY2024-25,consolidated,403,Profit and loss,pending_manual_check,952.75,INR crore,consolidated,accepted,True,True,False
+G25,Deepak Nitrite Limited,profit_after_tax,550.66,INR crore,FY2025-26,consolidated,403,Profit and loss,pending_manual_check,550.66,INR crore,consolidated,accepted,True,True,False
+G26,Deepak Nitrite Limited,profit_after_tax,697.37,INR crore,FY2024-25,consolidated,403,Profit and loss,pending_manual_check,697.37,INR crore,consolidated,accepted,True,True,False
+G27,Deepak Nitrite Limited,operating_cash_flow,538.95,INR crore,FY2025-26,consolidated,404,Cash flow,pending_manual_check,538.95,INR crore,consolidated,accepted,True,True,False
+G28,Deepak Nitrite Limited,operating_cash_flow,624.7,INR crore,FY2024-25,consolidated,404,Cash flow,pending_manual_check,624.7,INR crore,consolidated,accepted,True,True,False
+G29,Deepak Nitrite Limited,retained_earnings,5278.1,INR crore,FY2025-26,consolidated,429,Note 19 Other equity,pending_manual_check,5278.1,INR crore,consolidated,accepted,True,True,False
+G30,Deepak Nitrite Limited,retained_earnings,4827.13,INR crore,FY2024-25,consolidated,429,Note 19 Other equity,pending_manual_check,4827.13,INR crore,consolidated,accepted,True,True,False
