@@ -101,7 +101,6 @@ The injected errors are **made up for testing**. They are not mistakes found in 
 - The script reads a text copy of the report and looks for fixed line labels. It will not work on another report without changes.
 - A few figures used only for cross-checking (net worth, two ratios, finance cost without lease interest) and the credit rating are typed into the code.
 - The gold set covers only 30 values. A 100% match does not prove that every value is correct.
-- The `verification_status` column in `gold_set.csv` shows what has been checked by hand. Rows marked `pending_manual_check` have not been checked yet.
 - Cohen's kappa is not calculated, because there are no two independent human annotations.
 - The Z'' score is only a screening tool. It uses past balance sheet figures and ignores future spending plans. ICRA expects the large capital expenditure to weaken credit measures for some years.
 - Only two years are compared, so this is not a long-term trend.
