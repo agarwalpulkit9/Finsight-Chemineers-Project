@@ -109,4 +109,4 @@ The injected errors are **made up for testing**. They are not mistakes found in 
 
 ## Use of AI
 
-I used an AI tool (Claude) to help prepare the data files, the gold set, the code, the tests, the notebook and this README.
+I used an AI tool code suggestions, boilerplate, debugging and explanations.
